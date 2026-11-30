@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "OpenAI may be in cost control mode",
+  "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+  "sv": "Enligt nyhetsbrevet har modellerna Astra 6.2 och Sol 6.2 troligen trimmats för lägre kostnad, eftersom antalet utdata- och resonemangstokens per uppgift har sjunkit tydligt. Modellerna verkar resonera betydligt mindre än konkurrenternas.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Nvidia chip buyers told to rule out Chinese renters to purchase GPUs",
+  "url": "https://www.cnbc.com/2026/11/26/neoclouds-nvidia-china-ai.html",
+  "sv": "Enligt nyhetsbrevet har USA:s administration infört en regel som begränsar fjärråtkomst till AI-chip, för att stoppa kinesiska bolag från att hyra Nvidias bästa chip i utländska datacenter. Chipförsäljare säger till neomoln att de inte får köpa chip om någon del av kapaciteten hyrs ut till kinesiska bolag.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "It's so over for Quantum Gravity?",
+  "url": "https://nirmalyakajuri.substack.com/p/its-so-over-for-quantum-gravity",
+  "sv": "Enligt nyhetsbrevet påstod en OpenAI-anställd i en artikel att han kvantiserat gravitationen, och artikeln blev viral på X. Texten drar slutsatsen att AI än så länge inte har löst kvantgravitationen.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "China's second-largest hog producer turns to barn robots",
+  "url": "https://heavytechasia.com/chinas-second-largest-hog-producer-turns-to-barn-robots/",
+  "sv": "Wens Foodstuff Group, Kinas näst största grisproducent, har investerat i Lasaite Robot som tillverkar robotar på räls i stallar. Enligt nyhetsbrevet mäter robotarna kroppstemperatur, foderintag och aktivitet i varje box och ger tidiga varningar vid sjukdom.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Why I'm Bullish on MCP for 2027",
+  "url": "https://www.philschmid.de/mcp-2027",
+  "sv": "Texten beskriver hur den tidiga entusiasmen kring MCP vändes till kritik och att många utvecklare gick över till CLI-verktyg när Skills kom. Enligt nyhetsbrevet är stämningen nu på väg att svänga och MCP-trafiken växer igen.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Multiagent coding is the future",
+  "url": "https://www.kalzumeus.com/2026/11/25/multiagent-coding-is-the-future/",
+  "sv": "Skribenten menar att kodning med flera agenter kommer att påverka både mjukvarubranschen och kunskapsarbete i stort. Enligt nyhetsbrevet har labben ännu inte gjort bra produkter för detta, och texten varnar för risker när agentsvärmar agerar självständigt mot infrastruktur.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Is Jevons Paradox holding?",
+  "url": "https://openrouter.ai/blog/insights/is-jevons-paradox-holding/",
+  "sv": "Enligt nyhetsbrevet har ökad användning hittills fått de totala utgifterna att stiga trots fallande tokenpriser. Den effekten har försvagats på senare månader: tokenförbrukningen fortsätter öka men utgiftstillväxten har saktat in tydligt.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Bullish on Human Intelligence",
+  "url": "https://jiaxin-wen.github.io/blog/bullish-on-human-intelligence.html",
+  "sv": "Skribenten invänder mot att mänsklig intelligens skulle vara förlegad. Enligt nyhetsbrevet begränsas de främsta AI-modellerna fortfarande av mänsklig kompetens när de ska bli bättre, och människor bör inte ge upp för tidigt på grund av hajpen.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "AI made self-hosting fun again",
+  "url": "https://janlukas.blog/posts/ai-self-hosting",
+  "sv": "Enligt nyhetsbrevet gör AI att vi kan bli lite mindre beroende av de stora techbolagen när det gäller att driva egna tjänster.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-11-27",
+  "dag": "fredag 27 november 2026",
+  "dag_kort": "27 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Interfaces in the Age of AI",
+  "url": "https://ilyabirman.net/meanwhile/all/interfaces-in-the-age-of-ai/",
+  "sv": "Enligt nyhetsbrevet handlar gränssnittsdesign inte bara om att rita knappar, något som designers nu börjar inse.",
+  "kategori": "Kreativt"
+ },
+ {
   "datum": "2026-11-26",
   "dag": "torsdag 26 november 2026",
   "dag_kort": "26 nov",

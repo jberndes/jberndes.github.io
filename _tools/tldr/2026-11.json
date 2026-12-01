@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "d1.3-ultra",
+  "url": "https://x.com/liquidai/status/2126374995399975380",
+  "sv": "Enligt nyhetsbrevet är d1.3-ultra en beslutsmodell som tränats på skannade dokument, kvitton, tabeller och långa rapporter. Den kan rangordna alternativ, extrahera data och notera tidsspann i ljud, och finns nu i Liquids konsol.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe)",
+  "url": "https://flaviocopes.com/google-ai-account-bans/",
+  "sv": "Enligt nyhetsbrevet stängdes en användares Google-konto av, men det berodde inte på Antigravity. Kontot hade inte använts på länge och en gåvoprov aktiverades, vilket gav utslag i Googles automatiska bedrägerisignaler.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Does Task Framing Change How Claude Code Works?",
+  "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+  "sv": "Ett litet experiment sa åt Claude Code att resultatet skulle bli AI-träningsdata. Kvaliteten på GPU-koden sjönk först 25 procent, men i en större omkörning krympte skillnaden till ett osäkert 7 procent.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "NVIDIA Releases Nemotron's 30B Image Generator",
+  "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+  "sv": "Enligt nyhetsbrevet genererar Nemotron-Labs-Image bilder en visuell token i taget och aktiverar 3 av 30 miljarder parametrar per steg. Nvidia har släppt modellvikter, tokenizer och inferenskod.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Sophon-Realtime v1",
+  "url": "https://github.com/adventists-ai/sophon-realtime",
+  "sv": "Sophon-Realtime v1 är enligt nyhetsbrevet en öppen röstmodell som lyssnar medan användaren pratar och svarar med en röst som kan skratta och sucka. Modellen på 4 miljarder parametrar går på ett 24 GB-grafikkort eller en Mac med 16 GB och kan växla mellan engelska och kinesiska.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+  "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+  "sv": "Enligt nyhetsbrevet har kryptografer från universitet och industri bildat en grupp som ska granska framsteg inom kryptoanalys och hjälpa organisationer vid möjliga krypteringsbrott. Gruppen har inte sagt om arbetet hänger ihop med AI-diskussionen.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices",
+  "sv": "Enligt nyhetsbrevet anklagar OpenAI Apple för att ha undergrävit leverantörsrelationer och använt orättvisa anställningsavtal. Det är ett svar på Apples stämning, och Apple kallar motkraven ett försök att avleda uppmärksamheten.",
+  "kategori": "Apple"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Samsung will reportedly reveal its first humanoid robot at CES",
+  "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/",
+  "sv": "Samsung ska enligt uppgift visa sin första humanoida robot på CES 2027. Nyhetsbrevet skriver att företaget satsar på bättre handmotorik och använder samma precisionstekniker som i sina mobiltelefoner.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Can Claude Work in a Lab?",
+  "url": "https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/",
+  "sv": "Forskare lät Claude driva ett simulerat kemilabb i två veckor. Enligt nyhetsbrevet blev slutresultatet ändå fel eftersom en zinkflaska inte innehöll det etiketten sa.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-11-30",
+  "dag": "måndag 30 november 2026",
+  "dag_kort": "30 nov",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Code-driven AI illustrations are more useful than images from dedicated image models",
+  "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+  "sv": "Enligt nyhetsbrevet kan språkmodeller nu skapa användbara 2D- och 3D-bilder definierade i kod. De är lätta att justera och passar bättre än bildmodeller för diagram, affischer, gränssnitt och spelgrafik.",
+  "kategori": "Kreativt"
+ },
+ {
   "datum": "2026-11-27",
   "dag": "fredag 27 november 2026",
   "dag_kort": "27 nov",

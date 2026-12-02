@@ -1,0 +1,102 @@
+[
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Dario Amodei Calls to Pace the Frontier",
+  "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+  "sv": "Enligt nyhetsbrevet har Anthropic skjutit upp förträningen av sin nästa modell från november till januari, främst för säkerhet och inriktning. Dario Amodei föreslår också lagar för frontier-AI, till exempel en väntetid på kanske 60 till 90 dagar innan en mycket kraftfullare modell får hjälpa till att förbättra framtida modeller.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026",
+  "url": "https://x.com/OpenRouter/status/2127441848339988867",
+  "sv": "Enligt nyhetsbrevet spenderade OpenRouters användare i går mer på Googles modeller än på Anthropics för första gången i år. Google var också störst totalt på plattformen, och Gemini Neon 4 finns nu på OpenRouter.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Inside GitHub Copilot Code Review",
+  "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+  "sv": "GitHub har enligt nyhetsbrevet byggt om kodgranskningen i Copilot. Flera oberoende AI-granskare på olika modeller körs, och deras fynd slås ihop till en enda granskning.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Project C2: new AWS technique spots the rare bugs the most advanced models miss",
+  "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+  "sv": "Amazons Project C2 kombinerar enligt nyhetsbrevet språkmodeller med automatiserat resonerande för att hitta svårfunna buggar. AWS hittade 800 buggar i 22 öppen källkod-projekt och öppnar tekniken för utvalda kunder.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Cursor has been officially Grok-ified",
+  "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
+  "sv": "Enligt nyhetsbrevet heter Cursor nu Grok Build, med i stort sett samma funktioner som förut. Från den 7 december ska användare skriva @Build i stället för @Cursor i appar som Slack och GitHub.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Google Search To Transform Into Personal Knowledge Agent In 2027",
+  "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+  "sv": "Google planerar enligt nyhetsbrevet att göra Sök till en personlig kunskapsagent nästa år. Den ska känna till användarens intressen och prenumerationer och på sikt kunna agera å användarens vägnar.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Samsung Heavy Aims for World's First Large Floating Data Center",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas",
+  "sv": "Samsung Heavy räknar enligt nyhetsbrevet med att snart få en order på ett stort flytande datacenter på en flod i Texas, med två enheter på 50 megawatt. Flytande datacenter är billigare att kyla och kräver ingen mark.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Anthropic's AI Finds Crack in Quantum-Proof Encryption Standards",
+  "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e",
+  "sv": "Enligt nyhetsbrevet tyder Anthropics forskning på att vissa kvantsäkra krypteringsskydd är svagare än man trott. Det är ingen omedelbar fara för dagens kryptering utan en teoretisk risk för framtida system.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Safari's built-in MCP server for AI coding agents",
+  "url": "https://flaviocopes.com/safari-mcp/",
+  "sv": "Safari 27 har enligt nyhetsbrevet en inbyggd MCP-server i safaridriver. Inlägget visar hur man aktiverar den och kopplar Claude Code, Codex eller Cursor, och jämför den med Playwright MCP och Chrome DevTools MCP.",
+  "kategori": "Apple"
+ },
+ {
+  "datum": "2026-12-01",
+  "dag": "tisdag 1 december 2026",
+  "dag_kort": "1 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+  "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+  "sv": "Enligt nyhetsbrevet startar förhandsvisningen av Quick Docs i december, och Quick Sheets och Quick Slides följer i januari. Appen ska utmana Microsoft.",
+  "kategori": "Webb och appar"
+ }
+]

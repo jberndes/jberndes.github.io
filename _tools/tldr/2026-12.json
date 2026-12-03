@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Amazon Ergo",
+  "url": "https://www.aboutamazon.com/amazon-ergo",
+  "sv": "Amazon har enligt nyhetsbrevet släppt Ergo, sin första modell med öppna vikter, byggd för kodning och AI-agenter. Modellen har 1,1 biljoner parametrar, finns på Bedrock och vikterna ligger på Hugging Face.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "NVIDIA Nemotron 4",
+  "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
+  "sv": "Nvidia har enligt nyhetsbrevet presenterat Nemotron 4, en familj öppna modeller för agenter som gör långa kod- och kunskapsuppgifter. Den första modellen, Nemotron 4 Super, väntas tidigt 2027.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "CellGemma: Predicting Cell Responses to Accelerate Cancer Research",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+  "sv": "CellGemma är enligt nyhetsbrevet en öppen modell från Google DeepMind som förutsäger hur mänskliga celler reagerar på läkemedel och genändringar. Den är tränad på över 564 miljoner celltillstånd och körs på ett enda grafikkort.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Epochal Nearly Doubles Qwen's Forecasting Skill With Historical Web Data",
+  "url": "https://epochal.com/blog/training-a-forecasting-agent-with-the-time-portal",
+  "sv": "Epochal tränade enligt nyhetsbrevet en liten Qwen-modell på cirka 10 000 händelser från prediktionsmarknader, där webbsökningen bara fick se information från före utfallet. Modellens prognosförmåga nästan fördubblades och slog en större Qwen-modell.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Meta is testing whether AI agents can sell hardware",
+  "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+  "sv": "Meta testar enligt nyhetsbrevet att sälja Muse Charm, ett halsband med AI-agent, kamera och mikrofon för 299 dollar. Det är osäkert om konsumenter vill ha sådana prylar jämfört med mobiler och smarta glasögon.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+  "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+  "sv": "Nvidias Kyber Galaxy är enligt nyhetsbrevet ett kompakt AI-system med 72 GPU:er som ska skickas upp i omloppsbana med SpaceX nästa år. Datacenter i rymden får obegränsad solkraft och ska ge mer kapacitet för AI-svar.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Projections",
+  "url": "https://githubnext.com/projects/projections/",
+  "sv": "Projections från GitHub Next är enligt nyhetsbrevet ett verktyg för att granska kodändringar utan att läsa koden. Det jämför strukturerade bilder av kodbasen och visar skillnaderna som interaktiva visualiseringar.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "How to tokenmaxx correctly",
+  "url": "https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly",
+  "sv": "Enligt nyhetsbrevet menar skribenten att AI-agenter ska användas för att utföra och utforska, men att människor själva ska fatta besluten. Agenter saknar sammanhang och omdöme, och den som lämnar över besluten riskerar att inte förstå sitt system.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "ty 1.0",
+  "url": "https://astral.sh/blog/ty-1.0",
+  "sv": "Astral har enligt nyhetsbrevet släppt version 1.0 av ty, en mycket snabb typkontroll och språkserver för Python.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-02",
+  "dag": "onsdag 2 december 2026",
+  "dag_kort": "2 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Introducing Laravel Rust",
+  "url": "https://laravel.com/blog/introducing-laravel-for-rust",
+  "sv": "Laravel Rust tar enligt nyhetsbrevet med sig Laravels sätt att bygga kompletta webbappar till språket Rust, med bland annat routing, inloggning, databasmodeller, köer och testhjälp.",
+  "kategori": "Webb och appar"
+ },
+ {
   "datum": "2026-12-01",
   "dag": "tisdag 1 december 2026",
   "dag_kort": "1 dec",

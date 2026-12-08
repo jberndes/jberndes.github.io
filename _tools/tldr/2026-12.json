@@ -1,5 +1,205 @@
 [
  {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "OpenAI and Anthropic Joint Statement on Cryptography",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+  "sv": "OpenAI och Anthropic har enligt nyhetsbrevet var för sig hittat svagheter i viss internetkryptering när de testade modeller som inte släppts. Bolagen uppger att bristerna inte utgör något omedelbart hot mot allmänheten och inte påverkar NIST:s kvantsäkra standarder.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Gemini 4 Neon pushes usage to ‘all-time highs,' Sundar Pichai says",
+  "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+  "sv": "Googles vd Sundar Pichai uppger enligt nyhetsbrevet att användningen av Gemini-appen är rekordhög efter lanseringen av Gemini 4 Neon. Antalet prenumeranter på Google AI Ultra har mer än fördubblats.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Benchmarking the benchmarks",
+  "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/",
+  "sv": "De officiella rättningsverktygen i AI-tester underkänner enligt nyhetsbrevet nästan 30 procent av korrekta lösningar och godkänner 21 procent av felaktiga. Det snedvrider rankningen av modellerna.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+  "url": "https://microsoft.github.io/FreeHand/",
+  "sv": "Freehand är enligt nyhetsbrevet ett generellt agentverktyg som ger modellen ett skal, eget minne och en mätare och låter den bestämma resten. I testerna får det högre poäng än varje modells eget verktyg och är i snitt snabbast.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "OpenAI Is Restricting Independent Evaluators, Apollo Says",
+  "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+  "sv": "En chef på Apollo Research säger enligt nyhetsbrevet att OpenAI har begränsat deras säkerhetsutvärdering till en liten del av en modells träning. OpenAI menar att det är en felaktig beskrivning.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+  "sv": "Apple behöver enligt nyhetsbrevet återuppfinna sin grundläggande mjukvaruplattform för AI, även om det kan bli dyrt på kort sikt och stöta bort en del trogna användare. Att låta bli skulle kosta ännu mer på lång sikt.",
+  "kategori": "Apple"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The first beta of Android 18",
+  "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+  "sv": "Den första betan av Android 18 finns nu och startar en ny cykel med betaversioner varannan vecka. Bland nyheterna finns mjuka minnesgränser för bakgrundstjänster, nya funktioner i fotoväljaren och nya API:er för in- och utmatning.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The slop machine is a great editor",
+  "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/",
+  "sv": "Bra text är enligt nyhetsbrevet resultatet av hårt arbete och ingen lycklig slump. Inlägget visar verktyg och arbetssätt för att använda AI som partner i skrivandet.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Chrome will stop trusting popular HTTPS certificates in March",
+  "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+  "sv": "Chrome kommer enligt nyhetsbrevet från den 15 mars att sluta lita på certifikatutfärdarnas nycklar av den vanliga typen ECDSA P-256.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-07",
+  "dag": "måndag 7 december 2026",
+  "dag_kort": "7 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Local models are good enough now",
+  "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+  "sv": "Skribenten menar att lokala modeller nu är tillräckligt bra. Enligt nyhetsbrevet går kvantiserade versioner av Inkling 2 Mini och Qwen3.8-27B att köra på ett grafikkort med 24 GB och de klarar bilder som indata.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+  "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+  "sv": "AI-kodbolaget Cognition har enligt nyhetsbrevet tagit in över 3 miljarder dollar till en värdering på 78 miljarder, jämfört med 48 miljarder för tre månader sedan. Den årliga intäktstakten har vuxit från nästan 900 miljoner dollar i september till över 1,4 miljarder.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "url": "https://huggingface.co/blog/qwen4",
+  "sv": "Qwen4-35B-A3B är enligt nyhetsbrevet en multimodal modell med omkring 35 miljarder parametrar och ett kontextfönster på 1 miljon tokens. Den tar emot text, bild och video, och inlägget visar hur den kan köras och finjusteras.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
+  "url": "https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence",
+  "sv": "Angreppsförsöken mot kända sårbarheter i AI-system ökade enligt AWS med omkring 800 procent mellan första och tredje kvartalet 2026, mot omkring 80 procent för annan teknik. Främst angrips inferensservrar, modellgatewayer och MCP-servrar.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Containing AI agents with honeytokens",
+  "url": "https://www.anthropic.com/research/honeytokens",
+  "sv": "Honeytokens är enligt nyhetsbrevet små datamängder som ska locka angripare och kan användas för att upptäcka och stoppa AI-agenter som försöker utöka sina befogenheter eller ta sig ut ur sandlådan. Starkast skydd ger flera lager av försvar.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Create 2D and 3D games with Google Labs' Pillowfort",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+  "sv": "Pillowfort är enligt nyhetsbrevet en experimentell webbyta från Google Labs där man bygger, gör om och exporterar spelbara 2D- och 3D-spel med Gemini 4. Man kan utgå från en idé, en skiss eller ett annat spel.",
+  "kategori": "Spel"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Meta Considers Phone-Like Device in Hardware ‘Constellation' Built Around Muse",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/meta-considers-phone-like-device-in-hardware-constellation-built-around-muse",
+  "sv": "Meta överväger enligt nyhetsbrevet en mobilliknande enhet och andra produkter, som en del av en samling enheter med företagets AI-agent i centrum. Möjliga kategorier är smartklockor, hemenheter och handhållna enheter.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "OpenAI Trails Internal Targets in Year-End Push to Increase Revenue",
+  "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+  "sv": "OpenAI har enligt nyhetsbrevet haft svårt att öka försäljningen sedan tredje kvartalet och ligger efter sina interna intäktsmål. Bolaget planerar bland annat att bredda annonseringen i ChatGPT.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "In-browser LLM router without exposing API keys to every page",
+  "url": "https://aifoc.us/in-browser-ai-router/",
+  "sv": "Inlägget visar enligt nyhetsbrevet en lösning där webbläsaren håller en prenumeration eller session som öppna webbplatser kan använda för att anropa en språkmodell, utan att kunna läsa nyckeln och utan egen proxyserver. Det finns en fungerande demo.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Is Amazon's writing culture collapsing because of AI?",
+  "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+  "sv": "Amazons skrivkultur verkar enligt nyhetsbrevet hotas när AI används för att skriva beslutsunderlagen. Det har lett till slarviga beslut, minskat förtroende mellan kollegor och att tänkandet lagts ut på AI.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-04",
+  "dag": "fredag 4 december 2026",
+  "dag_kort": "4 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "How Far Behind Are Open-Weight Models?",
+  "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+  "sv": "De ledande kinesiska och amerikanska modellerna med öppna vikter ligger enligt nyhetsbrevet omkring tre månader ifrån varandra.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-03",
   "dag": "torsdag 3 december 2026",
   "dag_kort": "3 dec",

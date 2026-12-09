@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Cohere Transcribe 2",
+  "url": "https://cohere.com/blog/transcribe-2",
+  "sv": "Cohere har enligt nyhetsbrevet släppt Transcribe 2 och Transcribe 2 Nano, två öppna taligenkänningsmodeller under Apache 2.0. Cohere uppger att Transcribe 2 har lägst ordfelfrekvens på engelska bland öppna modeller i december.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Inside Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+  "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+  "sv": "Nvidia ingick enligt nyhetsbrevet 2020 en överenskommelse med den kinesiska staten som hjälpte statskontrollerade bolag att kringgå USA:s exportkontroller. Avtalet hölls hemligt för investerare i över tre år, och vissa detaljer är fortfarande okända.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "OpenAI routes some Codex users to GPT 6.3 Astra",
+  "url": "https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/",
+  "sv": "OpenAI skickar enligt nyhetsbrevet vissa Codex-användare till en ännu inte presenterad modell kallad Astra Next. Tester visar att den klarar uppgifter 30 till 50 procent snabbare än GPT-6.2 Astra, främst tack vare effektivare användning av tokens.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Tesla, SpaceX Call Off Merger Talks",
+  "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV",
+  "sv": "Tesla och SpaceX har enligt nyhetsbrevet avslutat samtalen om en sammanslagning efter att inte ha kommit överens om villkor som värdering. Teslas aktie föll runt 9 procent före börsöppning medan SpaceX steg något.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Interoperable Context",
+  "url": "https://interoperable-context.org/letter",
+  "sv": "Ett brev förespråkar enligt nyhetsbrevet att användare ska kunna ta med sin information mellan olika AI-verktyg. Det pekar på att standarder som MCP, AGENTS.md och Agent Skills visar att det är möjligt och användbart.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "What if your SVG could take arguments?",
+  "url": "https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/",
+  "sv": "Artikeln handlar enligt nyhetsbrevet om att SVG kan stylas med CSS, men bara upp till en viss gräns. Rubriken ställer frågan om SVG skulle kunna ta emot argument.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Grok Build Launches Multiplayer Agents",
+  "url": "https://cursor.com/changelog/multiplayer-slack",
+  "sv": "Grok Build, tidigare Cursor, har enligt nyhetsbrevet gjort sina molnagenter flerspelarbaserade som standard. Vem som helst kan nämna @Build i verktyg som Slack, GitHub och Jira, och kollegor kan lägga till kontext eller styra agenten medan den arbetar.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Alphabet's Wing Drone-Delivery Service Expands Partnership With DoorDash",
+  "url": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3",
+  "sv": "Wing utökar enligt nyhetsbrevet samarbetet med DoorDash och börjar nästa år leverera i bland annat Houston, Detroit, Kansas City och Phoenix. Dronerna hovrar över trädgårdar och sänker ner paketen med en lina.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Why I worry about superhuman AI persuasion",
+  "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+  "sv": "Skribenten menar enligt nyhetsbrevet att AI:s förmåga att manipulera och påverka sannolikt kommer att överstiga människans bästa nivå inom en nära framtid. Den bör enligt texten motverkas med fler åtgärder, bland annat eftersom den kan få människor att tro på felaktigheter.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-08",
+  "dag": "tisdag 8 december 2026",
+  "dag_kort": "8 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+  "url": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+  "sv": "Blue Origin har enligt nyhetsbrevet fått 10 miljarder dollar i sin första externa finansieringsrunda, vilket ger ett värde på över 140 miljarder dollar. Pengarna ska bland annat gå till fler uppskjutningar med New Glenn och till satellitnätet TeraWave.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-07",
   "dag": "måndag 7 december 2026",
   "dag_kort": "7 dec",

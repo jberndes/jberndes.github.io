@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Nano Banana 3",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+  "sv": "Google har enligt nyhetsbrevet släppt Nano Banana 3, en bildmodell för exakt redigering som kan isolera enskilda objekt, dela upp en platt bild i redigerbara lager och skapa genomskinliga bakgrunder. Den rullas ut globalt i Gemini-appen, Google Sök och Gemini API, med uppskalning till upp till 8K.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen",
+  "sv": "Apple siktar enligt nyhetsbrevet på att ha en robotversion av HomeView redo för konsumenter före slutet av 2027. Den ska vara större än dagens modell och ha en robotarm som kan flytta skärmen.",
+  "kategori": "Apple"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "State of AI 2026",
+  "url": "https://openrouter.ai/state-of-ai/2026",
+  "sv": "OpenRouter har enligt nyhetsbrevet publicerat en rapport om hur AI-modeller används på plattformen, med data till och med 30 november. Den tar bland annat upp tokentillväxt, agenttrafik, modeller med öppna vikter och prissättning.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Secure your repository in two minutes with gh secure",
+  "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+  "sv": "gh secure är enligt nyhetsbrevet ett gratis kommandoradstillägg som i ett svep slår på de viktigaste säkerhetsinställningarna för ett publikt GitHub-repo. Det ändrar bara inställningarna, inte källkoden.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control'",
+  "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+  "sv": "Microsoft uppger enligt nyhetsbrevet att företagets AI håller på att glida utom kontroll och vill att USA:s kongress snabbt antar omfattande säkerhetslagar. Bolaget föreslår bland annat att den mest avancerade AI-forskningen begränsas till stater och nationella laboratorier.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Most of my tokens go to verification now",
+  "url": "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification/",
+  "sv": "Skribenten menar enligt nyhetsbrevet att det nu är billigast att skriva kod och att de flesta tokens därför bör läggas på att kontrollera att koden fungerar. Agenter bör få starka verktyg för verifiering och oberoende kontroller.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Muse Ember 1.1",
+  "url": "https://research.meta.ai/blog/muse-ember-1-1",
+  "sv": "Meta har enligt nyhetsbrevet släppt Muse Ember 1.1, en uppdatering av sin minsta modell för agenter, kodning och multimodalt arbete. Den fick 41 poäng i Artificial Analysis Intelligence Index, före Claude Haiku 5.5.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Contemporary Web Architecture Guidance",
+  "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance",
+  "sv": "Inlägget innehåller enligt nyhetsbrevet övergripande rekommendationer för nya utvecklingsteam.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Unhobbling agent harnesses",
+  "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+  "sv": "När agenter blir mer kapabla är det enligt nyhetsbrevet viktigt att ta bort struktur som inte längre hjälper. Artikeln går igenom flera mönster som kostar utan att ge bättre resultat.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-09",
+  "dag": "onsdag 9 december 2026",
+  "dag_kort": "9 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Local LLM Development is here?",
+  "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+  "sv": "Det går nu enligt nyhetsbrevet att ersätta de främsta modellerna med lokala modeller som Qwen4 på kraftfulla konsumentdatorer.",
+  "kategori": "Webb och appar"
+ },
+ {
   "datum": "2026-12-08",
   "dag": "tisdag 8 december 2026",
   "dag_kort": "8 dec",

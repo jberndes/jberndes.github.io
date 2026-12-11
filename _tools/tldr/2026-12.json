@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Anthropic launches Explore for sharing Claude creations, claim your username",
+  "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
+  "sv": "Explore är enligt nyhetsbrevet en ny sida för att hitta verktyg som andra har byggt med Claude, till exempel instrumentpaneler, kalkylatorer och uppgiftslistor. Företag med Team- och Enterprise-abonnemang får en egen Explore-sida.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees",
+  "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+  "sv": "Google bygger enligt nyhetsbrevet in sin Gemini-agent direkt i Workspace-apparna och lanserar särskilda medarbetaragenter, så kallade minis, för personer och team. Dessutom kommer en samlad administratörskonsol.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Midjourney V9 Adds Live Previews and Thinking Mode",
+  "url": "https://x.com/midjourney/status/2130759354194518145",
+  "sv": "Midjourneys V9-modeller förhandsvisar enligt nyhetsbrevet bilder medan användaren skriver och har ett tänkande läge för längre och mer komplexa instruktioner. De får också 4K-uppskalning, en ny redigeringsmodell och bättre typografi.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides",
+  "url": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/",
+  "sv": "Rivians förarlösa robottaxi D2 ska enligt nyhetsbrevet börja köra för Uber 2028, med start i San Francisco och Miami. Avtalet omfattar upp till 50 000 självkörande fordon.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Using Claude to Find a Dwarf Planet Candidate",
+  "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+  "sv": "Claude Fable 5.2 hittade enligt nyhetsbrevet en ljusstark dvärgplanetskandidat bortom Neptunus i öppna teleskopdata på knappt fem timmar. En forskare utan tidigare vana vid planetjakt hade bett modellen leta efter den hypotetiska Planet 9.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Universal Brain Model",
+  "url": "https://aidemos.atmeta.com/universal-brain/blog/",
+  "sv": "Universal Brain Model har enligt nyhetsbrevet tränats på 113 000 timmars inspelningar från fler än 35 000 personer för att modellera mänsklig hjärnaktivitet. Modellen, koden och testresultaten är öppna för alla.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Ideogram 4.6 Dev",
+  "url": "https://ideogram.ai/models/4.6-dev",
+  "sv": "Ideogram 4.6 Dev är enligt nyhetsbrevet en öppen modell för exakt bildredigering: du beskriver ändringen och resten av bilden behålls. Vikterna kan laddas ner och köras på egen hårdvara.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+  "url": "https://blog.cloudflare.com/new-security-audit-skill",
+  "sv": "Cloudflares security-audit-skill kan enligt nyhetsbrevet göra en fullständig granskning av en typisk tjänst för ungefär 15 till 100 dollar i modellkostnad. Den kan därför användas även på stora kodbaser.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+  "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+  "sv": "Med interna modeller från OpenAI och Anthropic har forskare enligt nyhetsbrevet delvis löst Yang-Mills-problemet, ett av millennieproblemen. Hela problemet är fortfarande olöst.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-10",
+  "dag": "torsdag 10 december 2026",
+  "dag_kort": "10 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "GPUI Has Its Own Repository",
+  "url": "https://zed.dev/blog/gpui-own-repository",
+  "sv": "GPUI har enligt nyhetsbrevet flyttats från Zeds kodförråd till ett eget under licensen Apache 2.0. Förrådet innehåller en AGENTS.md och skills för kodningsagenter.",
+  "kategori": "Webb och appar"
+ },
+ {
   "datum": "2026-12-09",
   "dag": "onsdag 9 december 2026",
   "dag_kort": "9 dec",

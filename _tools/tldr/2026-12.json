@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Gemini Transcribe 1 and Transcribe Live 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+  "sv": "Google har enligt nyhetsbrevet släppt två modeller som gör tal till text: Transcribe Live 1 för röstagenter i realtid och Transcribe 1 för inspelningar på upp till åtta timmar.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Huang Is Turning Nvidia Into World's Gatekeeper of AI Computing",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership",
+  "sv": "Nvidia ska enligt nyhetsbrevet behålla äganderätten till datorer som levereras till molnleverantörer utomlands och kontrollera på plats att de står rätt. De nya reglerna gäller inte de största molnjättarna.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "AI R&D Risk Update: December 2026",
+  "url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+  "sv": "Anthropic bedömer enligt nyhetsbrevet att deras modeller ännu inte kan automatisera AI-forskningen helt, men att de kan påskynda den betydligt. Företaget har ändrat sin bedömning av katastrofrisken från den interna modellen från låg till osäker.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
+  "sv": "Amazon planerar enligt nyhetsbrevet en rad nya enheter från 2027, bland annat mobila AI-prylar, för att ta den mer agentlika versionen av Alexa utanför hemmet.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Brain Perception Decoder",
+  "url": "https://aidemos.atmeta.com/brain-perception-decoder",
+  "sv": "Metas modell återskapar enligt nyhetsbrevet video, ljud och språk från upp till 30 sekunders hjärnavbildning med fMRI. Resultatet är inte perfekt men fångar kärnan i filmscener.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona",
+  "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+  "sv": "SpaceX har enligt nyhetsbrevet fått tillstånd att börja bygga ett datacenter för 50 miljarder dollar i Arizona, trots lokalt motstånd. Beslutet togs med 7 röster mot 2 efter ett möte på nästan tio timmar.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Software factories should have a low output volume",
+  "url": "https://www.seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+  "sv": "Skribenten menar enligt nyhetsbrevet att automatiserade mjukvarufabriker med AI-agenter inte ska sikta på stora mängder kod, utan på få ändringsförslag av hög kvalitet.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Introducing the browser in the Agent API",
+  "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+  "sv": "Perplexity har enligt nyhetsbrevet lagt till en webbläsare i sitt Agent API, så att agenter kan göra saker som att skicka formulär i en avskärmad Chromium-miljö. Sidorna läses som strukturerad text, vilket minskar behovet av skärmbilder.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "YouTube Enters Audiobook Market to Take on Spotify, Amazon",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/youtube-enters-audiobook-market-to-take-on-spotify-amazon",
+  "sv": "YouTube har enligt nyhetsbrevet lanserat en särskild sida för böcker med användarnas videor och recensioner samt gratis ljudböcker.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-11",
+  "dag": "fredag 11 december 2026",
+  "dag_kort": "11 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+  "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+  "sv": "AlphaFold Kinome förutsäger enligt nyhetsbrevet hur enzymer som kallas kinaser slår på och av proteiner för att samordna cellens beslut.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-10",
   "dag": "torsdag 10 december 2026",
   "dag_kort": "10 dec",

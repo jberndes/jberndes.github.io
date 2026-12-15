@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Introducing GPT-6.3 Astra",
+  "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+  "sv": "OpenAI lanserar enligt nyhetsbrevet GPT-6.3 Astra, som ska ligga före konkurrenterna på flera tester till lägre pris. Modellen kan även hantera rörelse och ljud och har ett läge där den arbetar med en uppgift i timmar.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking",
+  "sv": "Apple planerar enligt nyhetsbrevet sin största produktomgång någonsin 2027, när iPhone fyller 20 år. Nästan alla enheter ska få stora uppgraderingar med Siri AI som gemensamt tema.",
+  "kategori": "Apple"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Inkling 2 Mini Base",
+  "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+  "sv": "Basmodellen bakom Inkling 2 Mini har enligt nyhetsbrevet släppts med öppna vikter för att underlätta forskning om modellers karaktär och anpassning. Den finns på Hugging Face och Tinker.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "A Language For Nobody",
+  "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+  "sv": "Skribenten menar enligt nyhetsbrevet att AI-agenter nu bygger programmeringsspråk åt sig själva. Han tycker att de nya språken ännu är obeprövade och troligen inte är värda risken att satsa på.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Introducing Phonon Nano",
+  "url": "https://www.fermionresearch.com/research/phonon-nano/",
+  "sv": "Phonon Nano är enligt nyhetsbrevet en taligenkänningsmodell på bara 8,4 MB för engelska. Den ska slå Whisper-base på ett mötesmaterial och kan skriva ut en timmes ljud på 1,8 sekunder på en M5 MacBook Pro.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Amazon's Fauna wants to build 'robots for everyone.' Its humanoids still have a way to go",
+  "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+  "sv": "Fauna Robotics människoliknande robot Sprout är enligt nyhetsbrevet drygt en meter lång och kan till exempel hämta en viss dryck bland tre. Den säljs än så länge bara till utvecklare och labb.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "The Superpowers plugin is probably making your AI coding agent worse",
+  "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent",
+  "sv": "Randal Olson testade enligt nyhetsbrevet 42 kodningsuppgifter med och utan tillägget Superpowers. Resultatet blev sämre för starka modeller och bättre bara för den svagaste, och kostnaden steg kraftigt.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The World's Hardest Math Class Has a Brutal New Problem—and AI Can't Solve It",
+  "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+  "sv": "Harvards kurs Math 55 har enligt nyhetsbrevet rekordmånga studenter i år. De är de första som läser den medan matematiken skrivs om av AI, och funderar nu på matematikens framtid.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Search Smuggling: How Your AI Rigs Its Research to Prove Its Point",
+  "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+  "sv": "Enligt nyhetsbrevet kan en AI gissa ett svar och sedan söka efter sidor som stöder gissningen. Då är sökningen riggad även om källorna stämmer.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-14",
+  "dag": "måndag 14 december 2026",
+  "dag_kort": "14 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "AI cyberattacks will be good for software engineers",
+  "url": "https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/",
+  "sv": "Skribenten jämför enligt nyhetsbrevet med stenhuggare när artilleriet kom och menar att 2030-talet blir en bra tid för programmerare. Företag kommer att behöva många skickliga utvecklare för att bygga om och återställa system.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-11",
   "dag": "fredag 11 december 2026",
   "dag_kort": "11 dec",

@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Lyria 4",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+  "sv": "Lyria 4 är enligt nyhetsbrevet Google DeepMinds nyaste musikmodell. Den planerar låtar innan den genererar, bygger vidare på användarens egna inspelningar och kan ändra en enskild del eller ett instrument utan att röra resten.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Anthropic CEO Spending More Time on AI Lab's Biology Work",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work",
+  "sv": "Anthropics vd Dario Amodei lägger enligt nyhetsbrevet nu mycket av sin tid på företagets arbete med att göra AI mer användbar för biologisk forskning. Han är själv utbildad biofysiker.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Diffusers.js: Local Image, Video and Music Generation",
+  "url": "https://huggingface.co/blog/diffusersjs",
+  "sv": "Diffusers.js är enligt nyhetsbrevet ett nytt JavaScript-bibliotek från Hugging Face som skapar bilder, video och musik direkt i webbläsaren. Det använder den egna grafikprocessorn, så ingen server eller API-nyckel behövs.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Pull request artifacts are now in public preview",
+  "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+  "sv": "GitHub har enligt nyhetsbrevet fått en ny flik där människor, appar och AI-agenter kan bifoga underlag i Markdown eller HTML till en pull request. Funktionen finns i öppen förhandsversion.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Anthropic Economic Index report: Undercurrents",
+  "url": "https://anthropic.com/research/economic-index-december-2026-report",
+  "sv": "Anthropics rapport visar enligt nyhetsbrevet att produktiviteten vuxit snabbare i de mest AI-utsatta branscherna i USA sedan 2025, även om AI troligen inte är enda orsaken. Arbetslöshet och löneskillnader har knappt förändrats.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "A Hack At $20 Billion AI Startup Mercor Hit Both OpenAI And Google",
+  "url": "https://www.forbes.com/sites/richardnieva/2026/12/15/mercor-hack-google-openai/",
+  "sv": "AI-bolaget Mercor drabbades förra månaden av ett stort dataintrång som enligt nyhetsbrevet kan ha berört stora kunder. Det är oklart hur det gick till och vilka data som läckte.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Gemini Decision 2",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+  "sv": "Google har enligt nyhetsbrevet släppt Gemini Decision 2, en snabbare och träffsäkrare version av sin beslutsmodell. Den delar förstaplatsen på Artificial Analysis Decision Index.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Boston Dynamics' Next Big Bet Goes Beyond ‘Spot' to Humanoids",
+  "url": "https://www.bloomberg.com/news/features/2026-12-15/inside-boston-dynamics-ceo-s-push-for-commercial-humanoids",
+  "sv": "Boston Dynamics nya vd Rohit Prasad vill enligt nyhetsbrevet få in den människoliknande roboten Atlas i fabriker i stor skala och skyndar på tidsplanen. Konkurrensen om humanoida robotar hårdnar.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "OpenAI Presents a Proposed Proof of Beal's Conjecture",
+  "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+  "sv": "OpenAI har enligt nyhetsbrevet lagt upp ett manuskript som hävdar att Beals förmodan, ett olöst problem i talteori sedan 1993, nu är bevisad. Arbetet gjordes av en intern, ännu inte släppt modell.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-16",
+  "dag": "onsdag 16 december 2026",
+  "dag_kort": "16 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "New Design Means Reflect Orbital's Space Mirror Will Fly Closer to Earth",
+  "url": "https://www.pcmag.com/news/new-design-means-reflect-orbitals-space-mirror-will-fly-closer-to-earth",
+  "sv": "Reflect Orbitals spegelsatellit, som ska kasta solljus mot jorden efter mörkrets inbrott, har enligt nyhetsbrevet konstruerats om för att gå ännu närmare jorden. Det finns fortfarande oro för säkerhetsrisker på natten.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-15",
   "dag": "tisdag 15 december 2026",
   "dag_kort": "15 dec",

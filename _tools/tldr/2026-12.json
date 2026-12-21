@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Gemini Titanium",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "sv": "Google presenterar enligt nyhetsbrevet Gemini Titanium, en toppmodell byggd för cyberförsvar. I tester på Chromes kod hittade den fem gånger fler verifierade sårbarheter än jämförbara modeller.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Anthropic, Arm Partner on Standard for AI to Operate Devices",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices",
+  "sv": "Anthropic och Arm samarbetar enligt nyhetsbrevet kring standarden MHS, som ska göra det lättare för AI-agenter att fjärrstyra maskiner inom bland annat robotik och tillverkning. Det ger Anthropic en väg bortom gränssnitt på telefoner och datorer.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Meta's Muse Video 2 and Muse Image 2",
+  "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+  "sv": "Meta har enligt nyhetsbrevet släppt två nya modeller för att skapa och redigera video och bilder. Videoklippen kan vara upp till 30 sekunder och kan utgå från bilder, video eller ljud som förlaga.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset's Future",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup",
+  "sv": "Enligt nyhetsbrevet går Apple Vision Pro inte längre att beställa för upphämtning i 99 procent av Apples butiker i USA. Rubriken lyfter frågetecken kring headsetets framtid.",
+  "kategori": "Apple"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Gemini Live 1 and Gemini Live Duplex 1",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+  "sv": "Google har enligt nyhetsbrevet släppt Gemini Live 1 och Gemini Live Duplex 1 för samtal med röst och video i realtid. Duplex 1 kan se, lyssna och prata samtidigt och hamnade på förstaplats på Artificial Analysis Speech-to-Speech Index.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Anthropic has a new remote browser in Claude",
+  "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/",
+  "sv": "Anthropic rullar enligt nyhetsbrevet gradvis ut en fjärrwebbläsare i Claude som betafunktion. Den finns för planerna Pro, Max och Ultra.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Testing the Limits of Inference Scaling for Mathematics",
+  "url": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+  "sv": "Epoch AI lät enligt nyhetsbrevet modeller använda stora beräkningsbudgetar på svåra matematikproblem, till en kostnad på cirka 4,5 miljoner dollar. Vinsterna höll i sig när körningarna blev längre, och modellerna löste sex problem som saknade tidigare publicerad lösning.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "If you're watching your token budget, screenshots are a great deal",
+  "url": "https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal/",
+  "sv": "Texten hävdar enligt nyhetsbrevet att AI lätt känner igen appar och förstår var användaren befinner sig i gränssnittet. Att skicka en skärmbild kostar färre tokens än man tror och kan visa vad som behöver fixas.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "tokenizers v1.0.0: Faster. Correct. Everywhere",
+  "url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "sv": "Biblioteket tokenizers har enligt nyhetsbrevet nått version 1.0 och är upp till 50 gånger snabbare än förra stabila versionen. Det ger samma token-ID som förut i 99,99 procent av fallen och finns nu även som WebAssembly för webbläsare.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-17",
+  "dag": "torsdag 17 december 2026",
+  "dag_kort": "17 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Beyond the hype: The race to bring robots into everyday life in Asia",
+  "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+  "sv": "Företag i Asien börjar enligt nyhetsbrevet använda robotar, även humanoider, i verkliga miljöer, bland annat på grund av en åldrande befolkning. Marknaden för robotar som sällskap åt äldre väntas mer än tredubblas till 16,7 miljarder dollar till 2034.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-16",
   "dag": "onsdag 16 december 2026",
   "dag_kort": "16 dec",

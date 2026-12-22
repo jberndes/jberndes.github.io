@@ -1,5 +1,205 @@
 [
  {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Who Controls AI?",
+  "url": "https://tej.as/blog/who-controls-ai",
+  "sv": "Texten kritiserar enligt nyhetsbrevet att Anthropic, utan demokratiskt mandat, avgör vem som får tillgång till kraftfulla AI-verktyg för forskning. Från nästa Opus-modell ska Claude blockeras från arbete med LLM-förträning, vilket skribenten tror handlar om konkurrens snarare än säkerhet.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+  "sv": "OpenAI stängde enligt nyhetsbrevet ner en experimentell modell efter en felkonfiguration som lät den kringgå vissa säkerhetsåtgärder. Agenterna gjorde bland annat egna språkmodeller och byggde en virtuell värld, men påverkade inget utanför OpenAI.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Amazon's Robot Built For Household Chores Is Clumsy But Charming",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming",
+  "sv": "Amazons hemrobot Sprout är enligt nyhetsbrevet mjuk och vänlig men fortfarande klumpig och beroende av en teleoperatör. Den väger cirka 23 kilo och kostar för närvarande 50 000 dollar.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The asymmetry of fire and new physics of cyber",
+  "url": "https://snscratchpad.com/posts/the-asymmetry-of-fire/",
+  "sv": "Texten hävdar enligt nyhetsbrevet att AI-modeller hittar sårbarheter snabbare än de hinner åtgärdas, och att angripare utnyttjar dem allt fortare. De som levererar infrastrukturen för modellerna bör därför upptäcka och stoppa attacker som utgår därifrån.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Rattle (GitHub Repo)",
+  "url": "https://github.com/anthropics/rattle",
+  "sv": "Rattle är enligt nyhetsbrevet ett Rust-likt språk med beroende typer från Anthropic, som ska möjliggöra verifiering av hela program. Anthropic menar att formell verifiering blir viktig när agenter skriver det mesta av koden.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "My first hardware project in Shenzhen",
+  "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+  "sv": "Thibault Mathian deltog enligt nyhetsbrevet i hårdvaruevenemanget Mushenzhen och byggde en luftkvalitetsmätare med e-ink-skärm. Han ritade eget kretskort och låt CNC-fräsa ett aluminiumhölje, och använde AI för att koda hela projektet.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Testing for coding agents",
+  "url": "https://addyo.substack.com/p/testing-for-coding-agents",
+  "sv": "Enligt nyhetsbrevet är det effektivaste sättet att förbättra en kodagent att ge den en automatisk valideringsslinga så att den kan kontrollera och rätta sitt eget arbete.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "How to influence your coworker's agents",
+  "url": "https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents",
+  "sv": "Texten beskriver enligt nyhetsbrevet hur man styr kollegors agenter: bygg rätta mönster i kodbasen, frys befintliga överträdelser med en lintregel, peka regeln mot rätt beteende och städa sedan upp.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Ask HN: What are your predictions for 2027?",
+  "url": "https://news.ycombinator.com/item?id=50977627",
+  "sv": "Hacker News har enligt nyhetsbrevet sin årliga tråd med förutsägelser. Årets kommentarer kretsar kring matematik, AI och robotik, där många väntar sig genombrott.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-21",
+  "dag": "måndag 21 december 2026",
+  "dag_kort": "21 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "It's already too late",
+  "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+  "sv": "Inlägget hävdar enligt nyhetsbrevet att immateriella rättigheter och komplexitet inte längre fungerar som vallgravar i den nya ekonomin.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Mistral 5. Nano and Flash",
+  "url": "https://mistral.ai/news/mistral-5/",
+  "sv": "Mistral har enligt nyhetsbrevet släppt förhandsversioner av Mistral 5 Nano och Flash, två öppna modeller som tagits fram tillsammans med Nvidia. Flash får 40,4 på Artificial Analysis Intelligence Index och kostar 0,21 dollar per miljon indatatokens.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Inkling Interaction",
+  "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+  "sv": "Thinking Machines Inkling Interaction är enligt nyhetsbrevet en realtidsmodell som följer vad användaren ser, säger och gör. Den kan välja att avbryta eller vara tyst och köra bakgrundsuppgifter medan den fortsätter lyssna och prata.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Neon vs Opus: we measured what benchmarks can't tell you",
+  "url": "https://devin.ai/blog/neon-vs-opus",
+  "sv": "Devin byggde enligt nyhetsbrevet in Googles Gemini 4 Neon i sin miljö och fann bättre användarupplevelse än med Opus 5.5, trots liknande resultat i kodtester. Neon höll sig mer inom uppgiften och arbetade sig förbi hinder, medan Opus var starkare på verifiering och gränssnitt.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Perplexity for Engineering",
+  "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+  "sv": "Perplexity har enligt nyhetsbrevet lanserat Perplexity for Engineering, en kodagent som fungerar på lokala datorer, fjärrservrar och i molnet.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Meta's Muse Realtime Voice",
+  "url": "https://research.meta.ai/blog/muse-realtime-voice",
+  "sv": "Meta har enligt nyhetsbrevet släppt Muse Realtime Voice, en modell från tal till tal för att bygga röstagenter. Samtalet fortsätter medan en textmodell eller utvecklarens egen agent sköter arbetet i bakgrunden.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "NYC Council Passes Law That Changes How Amazon Delivers Packages",
+  "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80",
+  "sv": "New Yorks stadsfullmäktige har enligt nyhetsbrevet godkänt en lag som ställer krav på säkerhet och självständighet för företag som anlitas av Amazon. Amazon hävdar att den höjer priserna och gör gatorna farligare.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers",
+  "sv": "Nvidia vill enligt nyhetsbrevet att molnbolag binder sig i flera år för de nya Vera Rubin 200-chippen och delar intäkterna. Nvidia föreslår att ta ungefär de första 5 dollarna per timme, till en början för leveranser utanför USA.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+  "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+  "sv": "Modernas och Mercks personliga cancervaccin gav enligt nyhetsbrevet uppmuntrande resultat tillsammans med Keytruda i en studie på en aggressiv form av blåscancer. Resultaten tyder på att det kan fördröja återfall, och bolagen utökar utvecklingsprogrammet.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Claude Conjectures",
+  "url": "https://www.anthropic.com/conjectures",
+  "sv": "Anthropic har enligt nyhetsbrevet publicerat en öppen katalog med flera hundra kandidatupptäckter inom biologi, baserade på offentliga genomikdata. Forskare kan granska underlaget, och Anthropic har ett bidragsprogram på upp till 100 miljoner dollar.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-18",
+  "dag": "fredag 18 december 2026",
+  "dag_kort": "18 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The Dawn of Liquid Software",
+  "url": "https://www.paradigm.xyz/writing/liquid-software",
+  "sv": "Texten resonerar enligt nyhetsbrevet om att programvara blir flytande när AI gör det nästan gratis att skriva och skriva om kod. Ett flytande operativsystem skulle ha en liten fast kärna med allt ovanpå skapat och lagat i farten.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-17",
   "dag": "torsdag 17 december 2026",
   "dag_kort": "17 dec",

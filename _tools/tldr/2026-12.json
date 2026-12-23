@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution",
+  "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+  "sv": "Anthropic har enligt nyhetsbrevet lanserat Claude Opus 5.6 och Sonnet 5.6 med oförändrade API-priser, samt betaverktyget Claude 3D Builds för 3D-utskrivbara designer. Användningsgränserna dubblas under helgerna och Claudes konstitution har uppdaterats för autonoma multiagentsystem.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Meta launches Muse Network, letting users' personal AI agents work together",
+  "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+  "sv": "Metas Muse Network låter enligt nyhetsbrevet personliga AI-agenter samarbeta med agenter som tillhör personer man litar på, till exempel för att samordna planer. Tjänsten finns i Muse-appen och ska snart rullas ut i WhatsApp.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt",
+  "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/",
+  "sv": "SpaceX fångade enligt nyhetsbrevet Super Heavy-boostern från Starships 16:e testflygning med tornets armar. Ett försök att återvinna själva Starship-farkosten ska också göras.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations & Valuations Are Sky-High",
+  "url": "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show",
+  "sv": "Enligt nyhetsbrevet är investerare mycket optimistiska till AI-baserad läkemedelsutveckling, och flera startups har värderats till miljarder innan de visat att modellerna fungerar i prövningar. Grundare hävdar att resultaten finns men hålls hemliga.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "PDD Kit (GitHub Repo)",
+  "url": "https://github.com/githubnext/pdd-kit",
+  "sv": "PDD Kit ska enligt nyhetsbrevet göra formell verifiering praktisk. Kodagenter hjälper utvecklaren att beskriva vad koden ska göra, skriver bevis för det och kör en verifierare, och kontrollerna läggs även in i CI.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Ask HN: So, where is all the improvement?",
+  "url": "https://news.ycombinator.com/item?id=50993690",
+  "sv": "Trådens fråga är enligt nyhetsbrevet varför inga stora techbolags produkter märkbart förbättrats trots AI. Det som däremot har förändrats är att människor kan bygga egna verktyg som de annars skulle ha betalat för.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "We are entering the software singularity",
+  "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+  "sv": "Texten hävdar enligt nyhetsbrevet att mjukvara snart går snabbare att bygga än att planera, och att små team kan göra mycket mer än förut. Det krävs bara maskiner som gör idéer till fungerande program snabbare än människor hinner bestämma nästa steg.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "San Francisco and the AI gold rush: what it feels like living here",
+  "url": "https://www.startingfromnix.com/p/what-living-in-san-francisco-feels",
+  "sv": "Skribenten beskriver enligt nyhetsbrevet hur det känns att bo i San Francisco just nu, där guldfebern kring AI gör staden mer överdriven och märklig än tidigare.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Google's AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business",
+  "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1",
+  "sv": "Google säger enligt nyhetsbrevet att antalet sökningar växer snabbare än på fem år, men att allt fler användare inte klickar på annonserna i sökresultaten.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-22",
+  "dag": "tisdag 22 december 2026",
+  "dag_kort": "22 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Nvidia CEO Jensen Huang vows to work 'tirelessly' to regain trust. Here's his holiday letter to employees",
+  "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+  "sv": "Enligt nyhetsbrevet har Nvidias aktie tappat mer än 40 procent sedan rekordnivån i oktober. Jensen Huang lovar i ett helgbrev till de anställda att arbeta outtröttligt för att vinna tillbaka förtroendet.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-21",
   "dag": "måndag 21 december 2026",
   "dag_kort": "21 dec",

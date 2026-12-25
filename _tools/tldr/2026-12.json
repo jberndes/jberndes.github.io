@@ -1,5 +1,205 @@
 [
  {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Tesla delivers its first Cybercab to a private customer",
+  "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+  "sv": "Tesla har enligt nyhetsbrevet levererat sin första Cybercab till en privatkund. Tvåsitsiga robotaxin saknar ratt och pedaler, kostar 29 990 dollar plus 299 dollar i månaden och får bara köra i begränsade områden.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+  "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+  "sv": "Enligt nyhetsbrevet föreslår OpenAI:s vd Sam Altman en ny federal myndighet i USA som ska skydda allmänheten mot skador från AI. Myndigheten skulle övervaka de mest kapabla AI-labben och se till att de följer gemensamma gränser och krav på säkerhetsunderlag.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Neuralink Completes First Surgery of LINK Pivotal Study",
+  "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/",
+  "sv": "Den första deltagaren i Neuralinks studie LINK har enligt nyhetsbrevet fått sitt implantat. Studien omfattar personer med ALS och undersöker hur datorstyrning med tankekraft kan ge mer självständighet i vardagen.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The future of frontend will be malleable software",
+  "url": "https://alexop.dev/posts/the-future-of-frontends/",
+  "sv": "Texten beskriver enligt nyhetsbrevet formbar mjukvara, där användare själva kan lägga till funktioner som utvecklaren aldrig tänkt på. Den visar hur idén kan användas i en webbutik, där en kundkonversation kan bli en fungerande ändring.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "My favorite software in 2026",
+  "url": "https://luke.hsiao.dev/blog/favorite-software-2026/",
+  "sv": "Mjukvaruingenjören Luke Hsiao listar enligt nyhetsbrevet de verktyg han rekommenderar, som en årlig tradition. Årets tema är verktyg för agenternas tid.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The strange death of intellectual life",
+  "url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual",
+  "sv": "Skribenten hävdar enligt nyhetsbrevet att AI kommer att tömma och till slut förstöra människors intellektuella liv. Modellerna förbättras snabbare än många trott, och författaren förundras över att flera framstående intellektuella verkar likgiltiga eller till och med glada över detta.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "My skills were getting in the way",
+  "url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way",
+  "sv": "Enligt nyhetsbrevet kan många äldre färdigheter och regler som gjordes för tidigare AI-modeller nu vara föråldrade. De kan till och med stå i vägen för de nyare modellerna.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "How we moved from AWS to Hetzner in three weeks",
+  "url": "https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/",
+  "sv": "Eaternity berättar enligt nyhetsbrevet hur de flyttade från AWS till Hetzner på tre veckor. Flytten beräknas sänka kostnaden med omkring 84 procent.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "fframes (GitHub Repo)",
+  "url": "https://github.com/dmtrKovalenko/fframes",
+  "sv": "fframes är enligt nyhetsbrevet ett ramverk för att rendera video från kod, där varje bildruta är ett SVG-träd som returneras av en Rust-funktion.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-24",
+  "dag": "torsdag 24 december 2026",
+  "dag_kort": "24 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "On AI Reverse Engineering",
+  "url": "https://blog.mozilla.ai/on-ai-reverse-engineering",
+  "sv": "Enligt nyhetsbrevet går det att göra reverse engineering med lokala modeller som Inkling 2 Mini eller Qwen4-35B-A3B.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+  "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+  "sv": "Två forskare från METR granskade enligt nyhetsbrevet under två månader om Anthropics interna agenter skulle kunna orsaka allvarlig skada utan att stoppas. De bedömer att agenterna, om de ville, troligen skulle kunna undergräva den interna övervakningen och den framtida modellutvecklingen utan att åka fast.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Laptop-sized open models match frontier 11 months later",
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "sv": "Enligt nyhetsbrevet hinner öppna modeller som får plats på en MacBook Pro med 48 GB ikapp de ledande AI-systemen på cirka 11 månader. De ligger närmast inom kodning och vetenskapligt resonemang och längst efter på faktaminne.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "OSS Scanner: early results and updates",
+  "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+  "sv": "Anthropics gratis OSS Scanner har enligt nyhetsbrevet anmält 594 öppna projekt sedan oktober, och underhållarna har rättat 21 337 rapporterade problem. Anthropic menar att modellerna blivit bättre på att skriva patchar som är värda att slå ihop, inte bara på att hitta buggar.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Cognition brings Devin to the iPhone and iPad",
+  "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+  "sv": "Enligt nyhetsbrevet kan en utvecklare nu starta en kodsession från mobilen, få en notis när Devin behöver uppmärksamhet och sedan granska och slå ihop pull requesten utan att öppna en dator.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Claude projects can now message each other",
+  "url": "https://claude.com/changelog/projects-can-message-each-other",
+  "sv": "Enligt nyhetsbrevet kan ett Claude-projekt nu skicka meddelanden till dina andra projekt. Funktionen är i beta i Claude-apparna och gäller planerna Pro, Max och Ultra.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+  "url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+  "sv": "SpaceX lyckades enligt nyhetsbrevet fånga både Super Heavy-boostern och Starship under testflygning 16, första gången en omloppsraket återvunnits helt. Båda är i gott skick och ska flygas igen.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale",
+  "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+  "sv": "Figure AI:s anläggning The Loop har enligt nyhetsbrevet 400 robotar som arbetar med hushållsuppgifter. Var femte minut skickas deras erfarenheter in för att finjustera Figures största modeller, och de uppdaterade policyerna skickas tillbaka till flottan.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "In Praise of Inefficiency",
+  "url": "https://kevinkelly.substack.com/p/in-praise-of-inefficiency",
+  "sv": "Texten menar enligt nyhetsbrevet att jakten på effektivitet delvis är felriktad, eftersom kreativitet kräver en viss ineffektivitet. Lösningar måste hittas bortom det som är lätt att nå, och optimering ska komma efter utforskande.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Congress Cracks Down on US AI Chips to China: What You Need to Know",
+  "url": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790",
+  "sv": "Enligt nyhetsbrevet har USA:s kongress lagt fram ett lagförslag som ska hindra Kina från att importera AI-chip, tillverka egna eller komma åt AI-datorkraft på distans. Förslaget behöver ännu president Trumps underskrift, och Kina har hotat med motåtgärder.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-23",
+  "dag": "onsdag 23 december 2026",
+  "dag_kort": "23 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Why I Prefer Typed Languages for AI Coding",
+  "url": "https://jonathannen.com/typed-languages-for-ai-coding/",
+  "sv": "Enligt nyhetsbrevet ger typer struktur och gränssnitt, vilket gör det lättare för utvecklare att förstå vad agenterna bygger och hur de ska styras.",
+  "kategori": "Webb och appar"
+ },
+ {
   "datum": "2026-12-22",
   "dag": "tisdag 22 december 2026",
   "dag_kort": "22 dec",

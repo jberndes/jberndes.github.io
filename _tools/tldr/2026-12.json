@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+  "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+  "sv": "Miljardbelopp i skulder med GPU-chip som säkerhet säljs enligt nyhetsbrevet på öppna marknader. Om chipen tappar i värde vid vidareförsäljning kan innehavarna sitta med värdelösa obligationer, trots att efterfrågan på begagnade chip fortfarande är stark.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "OpenAI Resumes Use of Experimental AI Under Better Controls",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+  "sv": "OpenAI har enligt nyhetsbrevet återupptagit internt bruk av en experimentell modell som stoppades av säkerhetsskäl. Nya säkerhetskontroller har lagts till och användningen sker under strängare begränsningar.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "One of the most intricate planetary missions ever stung by its own complexity",
+  "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+  "sv": "Rymdfarkosten BepiColombo har enligt nyhetsbrevet nått Merkurius efter 25 års utveckling och färd. En av orbitrarna lyckades inte släppa sin solskärm, och ESA ska återkomma med en ny plan senast i mitten av januari.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Humanoid Robots Take a Step Back From Legs",
+  "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+  "sv": "Enligt nyhetsbrevet bygger vissa robotföretag människoliknande överkroppar på hjulunderrede i stället för ben, eftersom benrobotar är dyra, komplicerade och instabila. Hjul passar bra i förutsägbara miljöer som fabriker och lager.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Can we “prove” a browser spec?",
+  "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/",
+  "sv": "En utvecklare formaliserade enligt nyhetsbrevet specifikationen för IndexedDB tillsammans med Claude och hittade flera webbläsarbuggar och inkonsekvenser i specen. Vissa var redan kända och många var av låg allvarlighetsgrad.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Rust in 2027: Runtime safety as the new normal",
+  "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/",
+  "sv": "Inlägget föreslår enligt nyhetsbrevet att Rusts mål för 2027 ska vara bevisad körtidssäkerhet, en högre nivå än språket garanterar i dag. Det är fortfarande öppet om man ska välja ett befintligt verktyg eller ändra i själva språket.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns",
+  "url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372",
+  "sv": "Enligt nyhetsbrevet planerar president Trump att skriva under en lag som begränsar export av avancerade chip till USA:s motståndare, trots att han tidigare uttryckt tvekan. Han säger att USA vill sälja chip över hela världen men också skydda de mest avancerade.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The best marketing I saw in December was fonts",
+  "url": "https://clementrog.com/marketing-2027",
+  "sv": "Flera personer släppte enligt nyhetsbrevet egna teckensnitt med nya funktioner, till exempel ett som markerar spamliknande fraser. Bakom varje släpp fanns ett företag, och den som gillar fonten tar reda på vem som gjort den.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Amazon Made One of the Year's Buzziest Movies—Then Refused to Release It",
+  "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672",
+  "sv": "Enligt nyhetsbrevet lät Amazons vd Andy Jassy Amazon Studios skrota en film om OpenAI:s vd Sam Altman, eftersom den porträtterade honom som oärlig och manipulativ och OpenAI är en viktig partner.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-25",
+  "dag": "fredag 25 december 2026",
+  "dag_kort": "25 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The App Store and the end of software scarcity",
+  "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+  "sv": "Texten menar enligt nyhetsbrevet att App Store behöver uppfinnas på nytt i AI-eran, eftersom kostnaden för att utveckla appar faller kraftigt och marknaden för kommersiella appar riskerar att kollapsa.",
+  "kategori": "Apple"
+ },
+ {
   "datum": "2026-12-24",
   "dag": "torsdag 24 december 2026",
   "dag_kort": "24 dec",

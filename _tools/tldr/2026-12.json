@@ -1,5 +1,205 @@
 [
  {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "OpenAI adds iPhone and iPad app previews to Codex Cloud",
+  "url": "https://www.testingcatalog.com/openai-adds-iphone-and-ipad-app-previews-to-codex-cloud/",
+  "sv": "Enligt nyhetsbrevet finns nu liveförhandsvisning av iPhone- och iPad-appar i Codex Cloud, så att man kan bygga iOS-appar utan att installera Xcode. Apple Watch stöds inte, och för att bygga, signera och installera appen krävs fortfarande en Mac med Xcode.",
+  "kategori": "Apple"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Anthropic under fire for hoovering up metadata on Claude users",
+  "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+  "sv": "Enligt nyhetsbrevet innehöll tidigare versioner av Claude Desktop en modul som samlade in mycket enhetsdata. Anthropic bekräftar modulen men säger att den är borttagen, att den var ett test för att hitta kontofarmar och återförsäljare, och att den inte läste chattar.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Beyond the Git bottleneck: scaling Git on any server",
+  "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+  "sv": "Fler team får enligt nyhetsbrevet problem med Git när kodagenter checkar ut mycket kod. Verktyget SourceFS uppges göra utcheckningar 26 gånger snabbare och minska nätverkstrafiken med 99,9 procent, utan att Git-servern eller klienten ändras.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Why open source repos are closing pull requests",
+  "url": "https://flaviocopes.com/issues-only/",
+  "sv": "Vissa open source-underhållare tar enligt nyhetsbrevet bara emot ärenden och inte pull requests, eftersom AI fyller deras listor. Att säkert avfärda alla föreslagna ändringar är dyrt och tröttande, och arbetssättet med enbart ärenden hoppar över externa ändringar helt.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Why people don't use RSS readers",
+  "url": "https://dynomight.net/feed-readers/",
+  "sv": "Enligt nyhetsbrevet ger de flesta RSS-läsare inte en särskilt bra upplevelse, och det är skribentens förklaring till varför människor inte använder dem.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "AI's Impact on Jobs Is Becoming Clearer",
+  "url": "https://www.wsj.com/tech/ai/ais-impact-on-jobs-is-becoming-clearer-14191e1a",
+  "sv": "Enligt nyhetsbrevet märks AI:s största påverkan på arbetsmarknaden genom utbyggnaden av datacenter.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Humane",
+  "url": "https://www.yanirnulman.com/humane",
+  "sv": "Texten berättar enligt nyhetsbrevet hur Humane utvecklade och lanserade AI Pin, ett av de tidigaste försöken att göra AI, ny hårdvara och nya gränssnitt till en konsumentprodukt. Lanseringen beskrivs som en läxa om övermod, produktbeslut och att förklara AI:s värde innan folk använder den.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Google's rigged plan for rivals, publishers, and itself",
+  "url": "https://rickysutton.substack.com/p/googles-rigged-plan-for-rivals-publishers",
+  "sv": "Enligt nyhetsbrevet kan domstolen som dömde Google som olagligt monopol ändå skydda företagets ledning inom AI-svar och den annonsmarknad som följer med.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The US Can't Afford To Lose the Race to the Moon",
+  "url": "https://www.bloomberg.com/opinion/articles/2026-12-28/the-race-to-the-moon-is-a-national-security-imperative",
+  "sv": "Debattartikeln hävdar enligt nyhetsbrevet att kapplöpningen om att återvända till månen är en fråga om nationell säkerhet. Den som kommer först kan ta de bästa platserna och få inflytande över reglerna, särskilt med tanke på Kinas militära uppbyggnad.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-29",
+  "dag": "tisdag 29 december 2026",
+  "dag_kort": "29 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "China Has Edge Over US as It Races to Bring Robots to Battlefield",
+  "url": "https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb",
+  "sv": "Enligt nyhetsbrevet experimenterar den kinesiska militären med robotar i många sammanhang, och en humanoid robotsoldat visades nyligen på en flygshow i Zhuhai. Amerikanska tjänstemän uppger att Xi har satt ett mål till nästa år för att kunna ta Taiwan med våld.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Ilya Sutskever's Safe Superintelligence is laying the groundwork for a commercial launch",
+  "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+  "sv": "Safe Superintelligence lämnar enligt nyhetsbrevet in allt fler varumärkesansökningar i USA, Storbritannien och Europa, vilket tyder på en möjlig kommersiell lansering. Ansökningarna är inte i sig ett tecken på en omedelbar lansering.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "AI Systems Are Speeding Up Algorithm Discovery",
+  "url": "https://www.lesswrong.com/posts/GfghcWRpJjxdaPGkK/o-my-god",
+  "sv": "Resultat som förbättrar körtiden för en känd algoritm kommer enligt nyhetsbrevet nu mer än en gång per dag, mot förr ungefär var tredje månad. Nästan alla nya algoritmer är opraktiska och vinner bara på enormt stora indata.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Llama's Activations Reveal Answers It Denies Knowing",
+  "url": "https://lesswrong.com/posts/nca3MpzbfHepfrmCd/a-model-denied-knowing-the-answer-but-its-activations-seem",
+  "sv": "Forskare fann enligt nyhetsbrevet att Llama 3.3 70B:s interna aktiveringar kan skilja dold kunskap från verklig osäkerhet. När en riktning kopplad till att dölja information togs bort steg antalet rätta svar från 1,9 till 63,3 procent i en frågetest där modellen hade incitament att ljuga.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Bloodshot (GitHub Repo)",
+  "url": "https://github.com/anomalyco/bloodshot",
+  "sv": "Enligt nyhetsbrevet samlar Bloodshot 3D-modellering, path tracing, simulering, 2D-grafik, klippning och ljudmixning i en kodbas så att man kan skriva en film i kod. Varje film kompileras till en enda binärfil och varje bildruta renderas oberoende med samma resultat varje gång.",
+  "kategori": "Kreativt"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR AI",
+  "rubrik": "Auto Routing Now Available on Vercel AI Gateway",
+  "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+  "sv": "Enligt nyhetsbrevet väljer Auto Routing en modell för varje förfrågan för att balansera kvalitet mot kostnad. Den använder en beslutsmodell som bedömer hur svår varje förfrågan är.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Amazon Is Discussing AI Shopping Deals With Meta and OpenAI",
+  "url": "https://www.thekeyword.co/news/amazon-meta-openai-agent-talks",
+  "sv": "Amazon för enligt nyhetsbrevet samtal om att koppla sin butik till AI-agenter från Meta och OpenAI. Inget avtal är klart, och samtalen handlar om datainsamling, avgifter och reklam.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Nvidia plans to become a frontier model company",
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-plans-to-become-a-frontier-model-company-will-rent-out-ai-hardware-and-monitor-chips-for-decades-jensen-huang-eyes-massive-recurring-revenue-while-rivaling-top-customers",
+  "sv": "Nvidia vill enligt nyhetsbrevet ta fram egna öppna AI-modeller nära de ledande och samtidigt behålla äganderätten till sin hårdvara och hyra ut den. Satsningen kan göra bolaget till en direkt konkurrent till sina största kunder.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Managers, here's why you should still hire human engineers",
+  "url": "https://www.seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
+  "sv": "Enligt nyhetsbrevet är språkmodeller ännu inte redo att helt ersätta mänskliga ingenjörer. En agent presterar helt olika i händerna på en mycket kompetent ingenjör och på en icke-teknisk person, och utan experter i loopen förstärks modellernas konstiga beteenden.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Cognitive-Adaptive UIs",
+  "url": "https://blog.mgechev.com/2026/12/23/cognitive-adaptive-ui-system1-system2/",
+  "sv": "Enligt nyhetsbrevet läser gränssnitt av användarens tankeläge från subtila beteendesignaler i webbläsaren och låter en AI anpassa gränssnittet. De passar bäst i större webbappar, medan en fast layout nästan alltid är bättre för enkla verktyg.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-28",
+  "dag": "måndag 28 december 2026",
+  "dag_kort": "28 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Going slow vs going fast",
+  "url": "https://www.il.moi/going-slow-vs-going-fast/",
+  "sv": "Enligt nyhetsbrevet menar skribenten att några av livets mest givande perioder kommer av att sakta ner och lära sig sådant som inte ger omedelbar nytta. När man väl bestämt sig bör man gå fort, men långsamt mellan livets kapitel.",
+  "kategori": "Övrigt"
+ },
+ {
   "datum": "2026-12-25",
   "dag": "fredag 25 december 2026",
   "dag_kort": "25 dec",

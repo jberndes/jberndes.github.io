@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Google Says Hackers Stole Code From Two Gemini Models",
+  "url": "https://www.wsj.com/tech/ai/google-says-hackers-stole-code-from-two-gemini-models-f75b860e",
+  "sv": "Enligt nyhetsbrevet stals kod från Gemini 4 Hydrogen och Gemini 4 Carbon förra veckan via en sårbarhet som rörde en anställds inloggningsuppgifter. Google har inte sagt vilken kod det gäller eller om modellvikterna togs.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Google's Labs Group Is 'Chasing the Future' to Find Its Next Big AI Hit",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products",
+  "sv": "Enligt nyhetsbrevet blir Google Labs allt viktigare eftersom enheten kan göra många små satsningar. Google har gjort stora AI-genombrott men haft svårt att göra dem till hitprodukter, och försöker nu med en rad nya agentprodukter.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "What AI Needs Next",
+  "url": "https://www.mixtureofexperts.co/p/what-ai-needs-next",
+  "sv": "Texten hävdar enligt nyhetsbrevet att modellerna ligger före allt runt omkring dem. De långsammare delarna, som att kontrollera modellernas arbete, bygga kraft och täta nya säkerhetshot, är där framtidens företag byggs.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "SpaceX Asks to Launch Satellite Network for Moon Communications",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
+  "sv": "SpaceX har enligt nyhetsbrevet ansökt hos den amerikanska FCC om att få skicka upp upp till 288 satelliter i omloppsbana runt månen och 317 i det cislunära rymden. Tillsammans blir det ett nätverk på 605 satelliter.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The next wave of software innovation will come from removing layers",
+  "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+  "sv": "Enligt nyhetsbrevet gör AI det möjligt att ta bort abstraktionslager och bygga skräddarsydda lösningar från enklare byggstenar. Ingenjörer ersätter stora bibliotek med små bitar egen kod, och vissa projekt flyttar till Rust.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "GitHub alternatives for the \"AI era\"",
+  "url": "https://blog.pragmaticengineer.com/github-alternatives-for-the-ai-era/",
+  "sv": "Nyhetsbrevet säger att GitHubs driftsäkerhet försämrades i år när agenter ökade mängden kod kraftigt. Texten listar alternativ och pekar ut Entire som det mest seriösa, med hög prestanda och GitHub-kompatibilitet.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Could Chinese IP theft destroy the US AI lead?",
+  "url": "https://blog.redwoodresearch.org/p/could-chinese-ip-theft-destroy-the",
+  "sv": "Enligt nyhetsbrevet är amerikanska modellvikter dåligt skyddade, och kinesiska projekt kan komma ikapp snabbt genom att stjäla. Det beskrivs som möjligt men osannolikt att Kina ändå skulle ta ledningen genom att kombinera tekniker.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "2026 letter",
+  "url": "https://zhengdongwang.com/2026/12/29/2026-letter.html",
+  "sv": "Enligt nyhetsbrevet har AI-kodagenter gått från att knappt fungera till att köras i svärmar om tiotusentals under året. Skribenten menar att AI-branschen misslyckats med att ge en positiv framtidsvision.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Let Your Browser Tests Heal Themselves",
+  "url": "https://blog.exe.dev/lazycue",
+  "sv": "LazyCue är enligt nyhetsbrevet ett experiment med självläkande webbläsartester, där testerna är fritext och en agent tolkar instruktionerna medan testet körs.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-30",
+  "dag": "onsdag 30 december 2026",
+  "dag_kort": "30 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "'Good Enough' AI Will Rattle the Top Labs in 2027",
+  "url": "https://www.bloomberg.com/opinion/articles/2026-12-29/2027-ai-good-enough-will-rattle-top-labs-like-anthropic-and-openai",
+  "sv": "Enligt nyhetsbrevet kan efterfrågan på de främsta AI-modellerna bli mindre än väntat, eftersom ren förmåga inte automatiskt blir ett försvar mot konkurrenter.",
+  "kategori": "Skola och AI"
+ },
+ {
   "datum": "2026-12-29",
   "dag": "tisdag 29 december 2026",
   "dag_kort": "29 dec",

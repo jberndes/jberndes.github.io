@@ -1,5 +1,105 @@
 [
  {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "OpenAI's chip guru considers going 'full vertical'",
+  "url": "https://www.semafor.com/article/12/30/2026/openais-chip-guru-considers-going-full-vertical",
+  "sv": "Enligt nyhetsbrevet är OpenAI:s egna Jalapeño-chip ett viktigt steg för att sänka kostnaden för inferens och höja marginalerna. Chippen behöver dock ström och effektiv nätverkskoppling, och optiska anslutningar och höghastighetsminne blir allt viktigare i nya datacenter.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Musk Says SpaceX's Anthropic Access Restored After Dispute",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+  "sv": "Enligt nyhetsbrevet har SpaceX och Anthropic löst sin tvist om åtkomst till Anthropics modeller. Anthropic hade klagat på att SpaceX-ingenjörer i hemlighet använde tekniken för egna konkurrerande produkter, vilket Elon Musk menar gällde en försumbar mängd kodexempel.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+  "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+  "sv": "Nyhetsbrevet säger att matematiska upptäckter från AI-labb hotar flera utbredda krypteringsalgoritmer. DSA, föråldrade Diffie-Hellman-grupper och parningsbaserad kryptografi beskrivs som mest sårbara, men det finns ingen information om hur praktiska attackerna är eller om de utnyttjats.",
+  "kategori": "Övrigt"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Break or die",
+  "url": "https://fzakaria.com/2026/12/30/break-or-die",
+  "sv": "Enligt nyhetsbrevet byggs språkekosystem av en mycket liten grupp bidragsgivare, och AI gör det lättare att bidra. Texten menar att projekt därför måste våga ändra sig hela tiden och att användare förväntas hänga med med hjälp av AI och automation.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "The Faster I can Build, the Slower I need to Write",
+  "url": "https://olshansky.info/tix/2026-12-23-we-are-entering-the-software-singularity",
+  "sv": "Nyhetsbrevet återger ett resonemang om att det i en värld där allt går fort finns ett värde i att sakta ner. Att skriva för hand kan hjälpa en att reflektera och tydliggöra tanken, medan det fortfarande är svårt att skapa något nytt.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Nobody asked for this AI future",
+  "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+  "sv": "Enligt nyhetsbrevet har Metas AI-chef Alexandr Wang yttrat sig kontroversiellt om mänsklighetens oundvikliga maktlöshet. Texten hävdar att de flesta inte vill ha den värld AI-labben utlovar och att det är ett politiskt problem, inte bara ett PR-problem.",
+  "kategori": "Skola och AI"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "RSS is the best social media network/platform/protocol, here's why",
+  "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+  "sv": "Enligt nyhetsbrevet är det enkelt att skriva ett program som genererar RSS och hosting kräver ingen stor serverprogramvara. Notiser är frivilliga, ingen kan pinga en, och svar skrivs som eget inlägg på den egna bloggen.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Ladybird is now available for Windows",
+  "url": "https://ladybird.org/posts/windows-alpha/",
+  "sv": "Nyhetsbrevet säger att den inbyggda Windows-versionen av Ladybird använder samma motor som på macOS och Linux. Den samspelar med Windows-tjänster som stavningskontroll och mediakontroller.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Michael's Python and Tech Predictions for 2027",
+  "url": "https://mkennedy.codes/posts/michaels-python-and-tech-predictions-for-2027/",
+  "sv": "Enligt nyhetsbrevet spår skribenten att Python blir mer populärt och att fler utvecklare använder AI-kodagenter. Han tror också att AI-bubblan inte spricker och att fritrådad Python knappt hunnit få fäste.",
+  "kategori": "Webb och appar"
+ },
+ {
+  "datum": "2026-12-31",
+  "dag": "torsdag 31 december 2026",
+  "dag_kort": "31 dec",
+  "nyhetsbrev": "TLDR Tech",
+  "rubrik": "Mozilla says Europe's DMA helped Firefox gain 8 million users",
+  "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+  "sv": "Enligt nyhetsbrevet har Firefox 5 procent av webbläsarmarknaden i Europa, där en valskärm för webbläsare krävs, och 3 procent i USA.",
+  "kategori": "Webb och appar"
+ },
+ {
   "datum": "2026-12-30",
   "dag": "onsdag 30 december 2026",
   "dag_kort": "30 dec",
